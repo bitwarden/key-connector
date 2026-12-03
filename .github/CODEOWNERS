@@ -12,19 +12,19 @@ src/KeyConnector/KeyConnector.csproj
 Directory.Build.props
 
 ## Docker-related files
-**/Dockerfile @bitwarden/dept-bre @bitwarden/team-key-management-dev @bitwarden/team-appsec
-**/*.Dockerfile @bitwarden/dept-bre @bitwarden/team-key-management-dev @bitwarden/team-appsec
-**/.dockerignore @bitwarden/dept-bre @bitwarden/team-key-management-dev @bitwarden/team-appsec
-**/docker-compose.yml @bitwarden/dept-bre @bitwarden/team-key-management-dev @bitwarden/team-appsec
-**/entrypoint.sh @bitwarden/dept-bre @bitwarden/team-key-management-dev @bitwarden/team-appsec
+**/Dockerfile @bitwarden/team-build-tooling @bitwarden/team-key-management-dev @bitwarden/team-appsec
+**/*.Dockerfile @bitwarden/team-build-tooling @bitwarden/team-key-management-dev @bitwarden/team-appsec
+**/.dockerignore @bitwarden/team-build-tooling @bitwarden/team-key-management-dev @bitwarden/team-appsec
+**/docker-compose.yml @bitwarden/team-build-tooling @bitwarden/team-key-management-dev @bitwarden/team-appsec
+**/entrypoint.sh @bitwarden/team-build-tooling @bitwarden/team-key-management-dev @bitwarden/team-appsec
 
-## BRE team owns these workflows ##
-.github/workflows/publish.yml @bitwarden/dept-bre
+## Release Tooling team owns these workflows ##
+.github/workflows/publish.yml @bitwarden/team-release-tooling
 
 ## These workflows have joint ownership ##
-.github/workflows/build.yml @bitwarden/dept-bre @bitwarden/team-key-management-dev
-.github/workflows/release.yml @bitwarden/dept-bre @bitwarden/team-key-management-dev
-.github/workflows/version-bump.yml @bitwarden/dept-bre @bitwarden/team-key-management-dev
+.github/workflows/build.yml @bitwarden/team-build-tooling @bitwarden/team-key-management-dev
+.github/workflows/release.yml @bitwarden/team-release-tooling @bitwarden/team-key-management-dev
+.github/workflows/version-bump.yml @bitwarden/team-release-tooling @bitwarden/team-key-management-dev
 
 # Claude related files
 .claude/ @bitwarden/team-ai-sme
