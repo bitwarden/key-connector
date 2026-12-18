@@ -8,8 +8,8 @@ namespace KeyConnector.Tests.Repositories;
 
 public static class ContainerImages
 {
-    public const string SqlServer = "mcr.microsoft.com/mssql/server:2022-latest";
-    public const string PostgreSql = "postgres:14";
+    public const string SqlServer = "mcr.microsoft.com/mssql/server:2025-latest";
+    public const string PostgreSql = "postgres:17";
     public const string MySql = "mysql:8";
     public const string MariaDb = "mariadb:10";
 }
